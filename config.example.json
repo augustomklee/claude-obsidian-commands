@@ -1,0 +1,16 @@
+{
+  "vaultPath": "/absolute/path/to/your/obsidian/vault",
+  "notesDir": "References",
+  "todosDir": "Todos",
+  "templatesDir": "Templates",
+  "defaultTemplate": "Work Template",
+  "planner": {
+    "tenantId": "00000000-0000-0000-0000-000000000000",
+    "plans": [
+      { "name": "Default", "id": "your-default-plan-id" },
+      { "name": "Jira",    "id": "your-secondary-plan-id" }
+    ],
+    "scriptPath": "/absolute/path/to/planner.ps1",
+    "template": "Planner Template"
+  }
+}
